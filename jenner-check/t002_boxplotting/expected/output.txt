@@ -1,0 +1,126 @@
+                            Summary Statistics - Age                            
+
+                            The UNIVARIATE Procedure
+                         Variable:  age  (Age in years)
+
+                                    Moments
+
+N                                 51    Sum Weights                       51
+Mean                       71.313725    Sum Observations         3637.000000
+Std Deviation               6.435807    Variance                   41.419608
+Skewness                    0.576090    Kurtosis                   -0.267858
+Uncorrected SS         261439.000000    Corrected SS             2070.980392
+Coeff Variation             9.024640    Std Error Mean              0.901193
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      71.313725  Std Deviation   6.435807
+Median    71.000000  Variance       41.419608
+Mode      65.000000  Range          27.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      60.000000
+1%          60.000000
+5%          63.000000
+10%         65.000000
+25% Q1      66.000000
+50% Median  71.000000
+75% Q3      76.000000
+90%         79.000000
+95%         85.000000
+99%         87.000000
+100% Max    87.000000
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     60.000000  Value     82.000000
+Value     62.000000  Value     83.000000
+Value     63.000000  Value     85.000000
+Value     64.000000  Value     85.000000
+Value     64.000000  Value     87.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         79.13256108         0
+Sign                     25.5         0
+Signed Rank              1326  0.000000001
+
+
+                    Stem Leaf                     #  Boxplot
+                 60 |0                      1   
+                 61 |                       0   
+                 62 |0                      1   
+                 63 |0                      1   
+                 64 |00                     2   
+                 65 |000000                 6   
+                 66 |00000                  5  |
+                 67 |000                    3  |
+                 68 |000                    3  |
+                 69 |                       0  |
+                 70 |000                    3  +
+                 71 |00                     2  +
+                 72 |00                     2  |
+                 73 |00000                  5  |
+                 74 |                       0  |
+                 75 |0000                   4  |
+                 76 |00                     2   
+                 77 |00000                  5   
+                 78 |                       0   
+                 79 |0                      1   
+                 80 |                       0   
+                 81 |                       0   
+                 82 |0                      1   
+                 83 |0                      1   
+                 84 |                       0   
+                 85 |00                     2   
+                 86 |                       0   
+                 87 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=Age in years
+           |     +-----+
+           |     |     |
+        60-----*-----87   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+        87+                                                *++
+          |                                         *  *+++
+          |                                      * * +++
+          |                                       +++
+          |                                   ++*+
+          |                                *****
+          |                             +**
+          |                          ****
+          |                      ++**
+          |                   +++**
+          |                ++*****
+          |          * ******
+          |      *  *+++
+        60+  *   ++++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+
+                            Summary Statistics - Age                           2
+

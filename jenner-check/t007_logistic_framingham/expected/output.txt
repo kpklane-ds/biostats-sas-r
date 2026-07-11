@@ -1,0 +1,203 @@
+                                                Assignment 4, Problem 1                                                 
+
+                                     
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+            Response Profile            
+    Probability modeled is death='0'    
+
+Ordered Value  death     Total Frequency
+-------------  --------  ---------------
+            1  0                      18
+            2  1                       6
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  1 2     
+death            2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: death
+
+Criterion     Value
+---------  --------
+AIC          30.090
+-2 Log L     26.090
+SC           32.446
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    1.6094          0.7746           4.3172      0.0377
+sex         -0.9163          0.9874           0.8611      0.3534
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+sex                0.400              0.058              2.770
+
+                                                Assignment 4, Problem 2                                                 
+
+                                     
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+            Response Profile            
+  Probability modeled is curSmoke='0'   
+
+Ordered Value  curSmoke  Total Frequency
+-------------  --------  ---------------
+            1  0                      12
+            2  1                      12
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  1 2     
+death            2  0 1     
+curSmoke         2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: curSmoke
+
+Criterion     Value
+---------  --------
+AIC          36.601
+-2 Log L     32.601
+SC           38.957
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    0.3365          0.5855           0.3302      0.5655
+sex         -0.6729          0.8281           0.6604      0.4164
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+sex                0.510              0.101              2.586
+
+                                                Assignment 4, Problem 3                                                 
+
+                                     
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+            Response Profile            
+    Probability modeled is death='0'    
+
+Ordered Value  death     Total Frequency
+-------------  --------  ---------------
+            1  0                      18
+            2  1                       6
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  1 2     
+death            2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: death
+
+Criterion     Value
+---------  --------
+AIC          25.651
+-2 Log L     17.651
+SC           30.363
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    8.1346          4.7385           2.9471      0.0860
+age         -0.3611          0.2269           2.5323      0.1115
+sex         -0.1318          1.2132           0.0118      0.9135
+bmi          0.4172          0.4367           0.9125      0.3394
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+age                0.697              0.447              1.087
+sex                0.877              0.081              9.451
+bmi                1.518              0.645              3.572
+
+                                                Assignment 4, Problem 4                                                 
+
+                                     
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+            Response Profile            
+  Probability modeled is diabetes='0'   
+
+Ordered Value  diabetes  Total Frequency
+-------------  --------  ---------------
+            1  0                      15
+            2  1                       9
+
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  1 2     
+death            2  0 1     
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: diabetes
+
+Criterion     Value
+---------  --------
+AIC          28.175
+-2 Log L     18.175
+SC           34.065
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept   -6.2004         29.9225           0.0429      0.8358
+age          0.0547          0.1767           0.0957      0.7571
+sex          2.0995          1.5500           1.8348      0.1756
+bmi         -0.2266          0.5078           0.1992      0.6553
+hdlc         0.1978          0.3218           0.3780      0.5387
+
+                     Odds Ratio Estimates                     
+
+Effect    Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------  --------------  -----------------  -----------------
+age                1.056              0.747              1.493
+sex                8.162              0.391            170.275
+bmi                0.797              0.295              2.157
+hdlc               1.219              0.649              2.290
+

@@ -1,0 +1,15 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: Option PS changed to 64.
+NOTE: Option LS changed to 80.
+NOTE: DATA in
+
+NOTE: Processing inline DATALINES (51 lines)
+
+NOTE: Read 51 rows from DATALINES.
+NOTE: Wrote in (51 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Summary Statistics: Age.
+NOTE: PROC UNIVARIATE

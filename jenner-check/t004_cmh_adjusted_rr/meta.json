@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cmh_adjusted_rr",
+  "source_file": "7CMHAdjustedRR.sas",
+  "source_blob_sha": "d4a6b1e6cc404e0b9bebccc6bca35fda2be10568",
+  "source_commit": "34198260e302dca3b632c2c313545058b8f7fbdd",
+  "notes": "Cochran-Mantel-Haenszel adjusted relative risk for a migraine treatment clinical trial, stratified by gender; self-contained inline DATALINES, run byte-identical to upstream. PROC FREQ CMH."
+}

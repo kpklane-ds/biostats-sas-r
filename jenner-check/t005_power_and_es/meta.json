@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_power_and_es",
+  "source_file": "5PowerAndES.sas",
+  "source_blob_sha": "bd28f42b49e1053a133de6919ca67957a149ef76",
+  "source_commit": "34198260e302dca3b632c2c313545058b8f7fbdd",
+  "notes": "Sample-size / power / effect-size calculator (Example 5.14) built from PROBIT() calls on inline CARDS scenarios (alpha, power, mu0, mu1, sigma); self-contained, run byte-identical to upstream. DATA step + PROC PRINT."
+}

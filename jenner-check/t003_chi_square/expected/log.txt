@@ -1,0 +1,17 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: Option PS changed to 62.
+NOTE: Option LS changed to 80.
+NOTE: DATA in
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote in (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Gender, Treatment Relationships and Independence.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_gender_trt.spec.json
+NOTE: PROC FREQ statement used.

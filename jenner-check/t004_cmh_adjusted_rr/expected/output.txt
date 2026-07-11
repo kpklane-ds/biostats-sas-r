@@ -1,0 +1,55 @@
+                                   Clinical Trial for Treatment of Migraine Headaches                                   
+
+                                                   The FREQ Procedure
+
+Controlling for Gender=female
+
+Table of Treatment by Response
+
+Treatment |    Better |      Same |      Total
+----------+-----------+-----------+-----------
+Active    |        16 |        11 |         27
+          |     30.77 |     21.15 |      51.92
+          |     59.26 |     40.74 |     100.00
+          |     76.19 |     35.48 |      51.92
+----------+-----------+-----------+-----------
+Placebo   |         5 |        20 |         25
+          |      9.62 |     38.46 |      48.08
+          |     20.00 |     80.00 |     100.00
+          |     23.81 |     64.52 |      48.08
+----------+-----------+-----------+-----------
+Total     |        21 |        31 |         52
+
+
+Controlling for Gender=male
+
+Table of Treatment by Response
+
+Treatment |    Better |      Same |      Total
+----------+-----------+-----------+-----------
+Active    |        12 |        16 |         28
+          |     22.22 |     29.63 |      51.85
+          |     42.86 |     57.14 |     100.00
+          |     63.16 |     45.71 |      51.85
+----------+-----------+-----------+-----------
+Placebo   |         7 |        19 |         26
+          |     12.96 |     35.19 |      48.15
+          |     26.92 |     73.08 |     100.00
+          |     36.84 |     54.29 |      48.15
+----------+-----------+-----------+-----------
+Total     |        19 |        35 |         54
+
+
+Summary Statistics for Treatment by Response
+Controlling for Gender
+
+Cochran-Mantel-Haenszel Statistics (Based on Table Scores)
+
+Statistic                             Value     DF         Prob
+--------------------------------------------------------------
+CMH General Association              8.3052      1       0.0040
+
+MH Common Odds Ratio                 3.3132
+95% CI Lower                         1.4456
+95% CI Upper                         7.5935
+

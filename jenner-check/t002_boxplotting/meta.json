@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_boxplotting",
+  "source_file": "3BoxPlotting.sas",
+  "source_blob_sha": "a7f3f2567cf8e05d0be9f74c055942ed243cdbe0",
+  "source_commit": "34198260e302dca3b632c2c313545058b8f7fbdd",
+  "notes": "Box-and-whisker plotting exercise (Example 2.6); self-contained inline CARDS age data, run byte-identical to upstream. PROC UNIVARIATE PLOT + PROC SGPLOT VBOX."
+}

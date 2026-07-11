@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_relrisk_format",
+  "source_file": "Ch8Prob1.sas",
+  "source_blob_sha": "ee5b7d314135c9fde526836c721a7637df691d32",
+  "source_commit": "34198260e302dca3b632c2c313545058b8f7fbdd",
+  "notes": "Chapter 8 Problem 1: custom PROC FORMAT value labels (eventf/grpf) applied to a 2x2 complications-by-therapy table, then PROC FREQ with RELRISK/CHISQ/EXPECTED; self-contained inline CARDS, run byte-identical to upstream."
+}

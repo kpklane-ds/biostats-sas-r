@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_logistic_framingham",
+  "source_file": "A4BASE.sas",
+  "source_blob_sha": "b766a875ced3b1126c655b08bce1e6bf7c5fc7f8",
+  "source_commit": "34198260e302dca3b632c2c313545058b8f7fbdd",
+  "notes": "SUBSTITUTED: upstream reads hca202.frmgham (Framingham Heart Study extract) via libname hca202in pointed at a UC Davis course filesystem path (/courses/...), unreachable outside that course. Replaced the DATA step's SET statement with an inline 24-row DATALINES block carrying the same columns (sex, death, curSmoke, age, bmi, diabetes, hdlc) used by the four PROC LOGISTIC models. All four MODEL statements are unchanged from the original. (An earlier attempt substituted A4Snippets.sas instead, which is richer student-authored code with sticky PROC FORMAT + reference-level CLASS syntax, but its final PROC FREQ TABLES age*sex*bmi*ldlc*diabetes produced an enormous sparse crosstab against thin mock data -- impractical to ship as a PR diff -- so A4BASE.sas, the simpler course-provided starting point the student also committed and ran, was used instead.)"
+}

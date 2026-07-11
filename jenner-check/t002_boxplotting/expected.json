@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-11T10:05:08.619935+00:00",
+  "_captured_run_id": "r_bc4512b8777c43f081dda1c4ac7aa0df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC SGPLOT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
